@@ -1,0 +1,5 @@
+streamlit>=1.38,<2.0
+pandas>=2.0
+qrcode[pil]>=7.4
+Pillow>=10.0
+zxing-cpp>=2.2
